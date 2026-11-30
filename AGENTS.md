@@ -1,6 +1,6 @@
 # AGENTS.md — mcode-plugins
 
-MCode 外观插件的开发仓，附“MCode 章鱼少女”的角色素材。现在是 GitHub 私有仓，以后计划公开：一切内容按公开标准写，不放公司内部信息（内部链接与主机名、测试账号、任务号、同事姓名）。
+MCode 外观插件的开发仓，附“MCode 章鱼少女”的角色素材。GitHub 公开仓：一切内容按公开标准写，不放公司内部信息（内部链接与主机名、测试账号、任务号、同事姓名）。
 
 - 构建、安装和校验命令见 README；改完跑 `npm test`。
 - 预设主题由 `scripts/palettes.mjs` 生成：改颜色改它，再运行 `node scripts/build-preset-themes.mjs`，不手改 `plugins/preset-themes/appearance/appearance.json`。
